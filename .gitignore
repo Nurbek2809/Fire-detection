@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual muhitlar
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# Runtime ma'lumotlar (avtomatik yaratiladi)
+snapshots/*.jpg
+snapshots/*.png
+snapshots/events.csv
+runs/
+*.log
+
+# Vaqtinchalik fayllar
+*.tmp
+*.bak
+*.part
+
+# OS
+desktop.ini
